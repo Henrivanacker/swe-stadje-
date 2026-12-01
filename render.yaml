@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: swe-city-parijsje
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      # Voor blijvende opslag: betaald plan + Disk op /data, en dan deze regel aanzetten:
+      # - key: DB_FILE
+      #   value: /data/data.json

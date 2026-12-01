@@ -1,0 +1,16 @@
+{
+  "name": "swe-city-parijsje",
+  "version": "1.0.0",
+  "description": "SWE CITY: PARIJSJE - online multiplayer open-world game",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
